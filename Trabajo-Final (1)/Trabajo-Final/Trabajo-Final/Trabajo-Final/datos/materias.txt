@@ -1,0 +1,7 @@
+AD33,Estructura de Datos,10
+CALC101,Cálculo,4
+ALGE101,Álgebra Lineal,4
+FISI101,Física,4
+ESTA101,Estadística,3
+METN201,Métodos Numéricos,4
+EDIF201,Ecuaciones Diferenciales,4

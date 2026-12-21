@@ -1,0 +1,35 @@
+# Mapa del campus ESPE Sangolqui (distancias aproximadas, editables)
+# P,codigo,nombre,x,y       -> lugar del campus (vertice) y su posicion en el plano (0-100)
+# C,origen,destino,metros   -> camino directo (arista con peso)
+P,ENT,Entrada principal,0,52
+P,PAR,Parqueadero,10,90
+P,ADM,Edificio administrativo,17,34
+P,BQA,Bloque A,31,4
+P,BQB,Bloque B,50,4
+P,BQC,Bloque C,68,4
+P,BQD,Bloque D,70,42
+P,BQG,Bloque G,84,52
+P,BQH,Bloque H,97,74
+P,BIB,Biblioteca,36,50
+P,LAB,Laboratorios,92,12
+P,BAR,Bar,46,82
+P,CIN,Centro de Investigación,76,98
+C,ENT,PAR,180
+C,ENT,ADM,240
+C,PAR,CIN,400
+C,ADM,BQA,150
+C,ADM,BIB,210
+C,BQA,BQB,120
+C,BQA,BIB,140
+C,BQB,BQC,110
+C,BQB,BAR,190
+C,BIB,BAR,160
+C,BIB,BQD,260
+C,BQC,BQD,150
+C,BQC,LAB,300
+C,BQD,BQG,130
+C,BQG,BQH,140
+C,BQG,LAB,180
+C,BQH,LAB,120
+C,BAR,CIN,520
+C,CIN,BQH,560

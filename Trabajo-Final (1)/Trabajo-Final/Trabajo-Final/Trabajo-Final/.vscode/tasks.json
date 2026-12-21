@@ -1,0 +1,34 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Control Docente",
+            "type": "shell",
+            "command": "make",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"],
+            "presentation": { "reveal": "always", "clear": true }
+        },
+        {
+            "label": "Ejecutar Control Docente",
+            "type": "shell",
+            "command": "make run",
+            "problemMatcher": ["$gcc"],
+            "presentation": { "reveal": "always", "focus": true, "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "Pruebas unitarias",
+            "type": "shell",
+            "command": "make test",
+            "group": "test",
+            "problemMatcher": ["$gcc"],
+            "presentation": { "reveal": "always", "clear": true }
+        },
+        {
+            "label": "Limpiar compilación",
+            "type": "shell",
+            "command": "make clean",
+            "problemMatcher": []
+        }
+    ]
+}

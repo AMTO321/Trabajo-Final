@@ -1,0 +1,9 @@
+# Compilacion
+build/
+bin/
+*.o
+*.d
+
+# Archivos temporales de las pruebas unitarias
+ut_*.txt
+otro_prefijo_inexistente_*
